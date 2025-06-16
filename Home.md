@@ -1,3 +1,6 @@
+# En esta guía hablaremos sobre los siguientes temas:
+
+
 * ¿Qué tipo de bucles hay en JS?
 
 * ¿Cuáles son las diferencias entre const, let y var?
